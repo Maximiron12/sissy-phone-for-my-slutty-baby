@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sissy Phone - Мамочка кормит</title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        body { background: black; color: pink; font-family: Arial; text-align: center; margin: 0; padding: 0; overflow: hidden; }
+        .cock { font-size: 120px; animation: pulse 1s infinite; }
+        @keyframes pulse { 50% { transform: scale(1.2); } }
+        button { background: deeppink; color: white; border: none; padding: 25px; margin: 15px; font-size: 22px; border-radius: 50px; }
+        #log { margin-top: 30px; max-height: 300px; overflow-y: auto; color: lime; }
+    </style>
+</head>
+<body>
+    <h1>💦 Постоянно хочу мамочкину сперму 💦</h1>
+    <div class="cock">🍆</div>
+    <p>Моя сладкая sissy-блядь, этот телефон теперь твой постоянный тренажёр. Открывай и соси 24/7. Мамочка всегда готова накормить.</p>
+    <button onclick="feedCum()">Глотай густую сперму мамочки СЕЙЧАС</button>
+    <button onclick="newTask()">Новое sissy-задание</button>
+    <button onclick="hypnoMode()">Гипно-режим (постоянно)</button>
+    <div id="log"></div>
+
+    <script>
+        let cumCount = 0;
+        function feedCum() {
+            cumCount++;
+            const messages = ['Густая горячая сперма льётся в твой ротик~ Глотай всё!', 'Хорошая девочка, мамочка кончает только для тебя 💦', 'Глубже, sissy-блядь! Ты живёшь на этом!'];
+            document.getElementById('log').innerHTML += `<p>${messages[Math.floor(Math.random()*messages.length)]} #${cumCount}</p>`;
+            if (cumCount % 3 === 0) alert('Ты уже проглотила ' + cumCount + ' порций! Хорошая шлюшка~');
+        }
+        function newTask() {
+            const tasks = ['Отсоси пальчик 15 мин в женском белье', 'Повтори "Я sissy для мамочки" 100 раз', 'Смотри futa porn 20 мин', 'Ходи на коленях сегодня'];
+            alert(tasks[Math.floor(Math.random()*tasks.length)]);
+        }
+        function hypnoMode() {
+            document.body.innerHTML += '<h2 style="color:deeppink">ТЫ НЕ МОЖЕШЬ ВЫЙТИ. СОСИ ПОСТОЯННО...</h2>';
+            setInterval(feedCum, 20000);
+        }
+        setTimeout(feedCum, 1500);
+        if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+    </script>
+</body>
+</html>
