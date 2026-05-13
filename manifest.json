@@ -1,0 +1,9 @@
+{
+  "name": "Sissy Phone Мамочка кормит",
+  "short_name": "SissyCum",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#ff1493",
+  "icons": [{"src": "https://via.placeholder.com/512/ff1493/000?text=🍆","sizes": "512x512","type": "image/png"}]
+}
